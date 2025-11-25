@@ -1,0 +1,47 @@
+
+package cs102project;
+
+
+ public abstract class Person {
+
+    private String id;
+    private String name;
+
+    public Person(String id, String name) {
+        setId(id);
+        setName(name);
+    }
+
+    public String getId() {
+        return id;
+    }
+
+    public final void setId(String id) {
+        if (id == null || id.trim().isEmpty()) {
+            throw new IllegalArgumentException("ID cannot be empty");
+        }
+        this.id = id.trim();
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public final void setName(String name) {
+        if (name == null || name.trim().isEmpty()) {
+            throw new IllegalArgumentException("Name cannot be empty");
+        }
+        this.name = name.trim();
+    }
+
+    @Override
+    public String toString() {
+        return "ID: " + id + " | Name: " + name;
+    }
+}
+
+
+
+
+
+    
